@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini pentru medici, în română
 
-9 prompturi gata de copiat pentru medici, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
+14 prompturi gata de copiat pentru medici, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
 
 > Versiunea cu buton de copiere, actualizată zilnic: [aplicabilai.ro/prompturi/medici/](https://aplicabilai.ro/prompturi/medici/?utm_source=github&utm_medium=referral&utm_campaign=prompturi-medici)
 
@@ -42,6 +42,16 @@ Sunt medic [specialitatea]. Un pacient vine la consultație cu o explicație pri
 - **Când îl folosești:** Când vrei o fișă clară de dat pacientului sau de pus pe site, pornind de la instrucțiunile pe care le dai deja.
 - **Ce verifici:** Că fiecare pas există în textul tău original și că nu s-au schimbat intervale, cantități sau medicamente; le confirmi în protocolul unității.
 - **Ce nu pui în chat:** Date de pacient sau programări reale; doar instrucțiunile generale ale cabinetului.
+
+### Mesaj de reamintire pentru controlul periodic
+
+```text
+Scrie 3 variante de mesaj scurt (SMS sau WhatsApp, maximum 300 de caractere fiecare) pe care cabinetul [de familie / de specialitate] îl trimite pacienților care au de făcut [controlul periodic / analizele de rutină / reevaluarea anuală]. Mesajul spune doar că e momentul pentru control, cum se face programarea ([telefon sau program, completezi tu]) și ce aduc cu ei. Ton cald, fără să numească vreo boală, vreun tratament sau rezultat, pentru că telefonul îl poate citi și altcineva. Fără emoticoane, fără presiune.
+```
+
+- **Când îl folosești:** Când vrei un mesaj-tip pentru pacienții cronici sau pentru controalele anuale, pe care îl trimiți tu sau asistenta.
+- **Ce verifici:** Că mesajul nu dezvăluie nimic despre starea de sănătate, că datele de contact sunt corecte și că pacienții și-au dat acordul să fie contactați pe acel canal (nota de informare a cabinetului).
+- **Ce nu pui în chat:** Lista pacienților, numerele lor de telefon, diagnosticele sau datele ultimei vizite; mesajul îl trimiți tu, din sistemul cabinetului.
 
 ## Administrativ
 
@@ -87,6 +97,26 @@ Fă un afiș pentru sala de așteptare a cabinetului [de familie / de specialita
 - **Ce verifici:** Lista actelor, față de cerințele în vigoare ale casei de asigurări și ale unității (sursa oficială), înainte de tipărire.
 - **Ce nu pui în chat:** Nume de pacienți sau de colegi; datele de contact le adaugi tu pe afișul final.
 
+### Chestionar de completat de pacient înainte de consultație
+
+```text
+Sunt medic [specialitatea] și vreau un chestionar pe care pacientul îl completează în sala de așteptare, înainte de prima consultație. Ce vreau să aflu: [motivul prezentării, de când, tratamente actuale, alergii cunoscute, investigații recente, alte puncte ale tale]. Formulează maximum 12 întrebări scurte, pe înțelesul oricui, fără termeni medicali neexplicați; unde se poate, cu variante de bifat (Da / Nu / Nu știu). Grupează-le pe 3–4 secțiuni cu titluri. Lasă spațiu pentru răspuns liber doar unde e nevoie. Încheie cu o propoziție care spune că răspunsurile le discută medicul la consultație.
+```
+
+- **Când îl folosești:** Când vrei să câștigi timp la consultație și pacienții uită să spună tratamentele sau investigațiile făcute.
+- **Ce verifici:** Că întrebările acoperă ce ai nevoie pentru specialitatea ta, că niciuna nu sugerează un diagnostic și că formularul final respectă cerințele unității privind datele pacientului (nota de informare GDPR).
+- **Ce nu pui în chat:** Datele unui pacient anume; în prompt descrii doar ce informații vrei să culegi, formularul îl completează pacientul pe hârtie sau în sistemul cabinetului.
+
+### Procedură internă pe pași pentru asistenta cabinetului
+
+```text
+Îți dau notițele mele despre cum se face în cabinet [activitatea: de ex. primirea pacienților programați, triajul apelurilor telefonice, curățenia și dezinfecția între pacienți, gestionarea stocului de materiale]: [lipește notițele]. Rescrie-le ca procedură internă de cel mult o pagină: scopul (o frază), cine o aplică, pașii numerotați în ordine, ce faci când ceva nu merge (2–3 situații) și cui spui. Fraze scurte, la imperativ. Nu adăuga pași sau reguli care nu sunt în notițele mele; dacă lipsește ceva evident, scrie la final întrebări, nu completa singur.
+```
+
+- **Când îl folosești:** Când vine o asistentă nouă sau o colegă vă înlocuiește și vrei ca regulile cabinetului să fie scrise clar, nu doar spuse.
+- **Ce verifici:** Că fiecare pas e din notițele tale și că procedura respectă normele în vigoare (de ex. cele de curățenie, dezinfecție și sterilizare), pe care le verifici în sursa oficială a Ministerului Sănătății.
+- **Ce nu pui în chat:** Nume de pacienți sau de colegi, parole, coduri de acces la sistemele cabinetului.
+
 ## Formare
 
 ### Rezumat de ghid clinic
@@ -108,6 +138,26 @@ Pregătesc o prezentare de [durata] minute pentru rezidenții de [specialitatea]
 - **Când îl folosești:** Când ai conținutul în cap sau în notițe și vrei rapid scheletul prezentării.
 - **Ce verifici:** Că structura respectă ce ai scris și că fiecare recomandare de pe slide e confirmată în ghidul în vigoare.
 - **Ce nu pui în chat:** Cazuri reale identificabile; cazul didactic îl construiești tu, anonimizat ca la o conferință.
+
+### Rezumat de articol științific pentru journal club
+
+```text
+Pregătesc o prezentare de [durata] minute la clubul de lectură al secției. Îți dau textul articolului: [lipește abstractul și secțiunile metodă, rezultate, discuție]. Fă un rezumat structurat: întrebarea studiului, tipul de studiu și populația, intervenția și comparația, rezultatul principal (exact cum e scris în articol, cu cifrele din text), limitele declarate de autori și limitele pe care le observi tu în metodă. Adaugă 4 întrebări pentru discuție. Folosește doar textul dat de mine; unde nu găsești o informație, scrie „nu apare în text”.
+```
+
+- **Când îl folosești:** Când ai de prezentat un articol la journal club sau vrei să-l parcurgi critic înainte de a-l cita.
+- **Ce verifici:** Fiecare cifră și concluzie față de articolul original: AI-ul poate inversa un rezultat sau poate rotunji. Evaluarea critică finală e a ta.
+- **Ce nu pui în chat:** Date ale pacienților din propria secție sau rezultate nepublicate ale echipei; doar textul articolului publicat.
+
+### Abstract pentru o conferință medicală, din textul tău
+
+```text
+Scriu un abstract pentru [conferința / congresul de specialitate], limita este de [numărul] de cuvinte, structura cerută: [de ex. Introducere, Obiective, Material și metodă, Rezultate, Concluzii]. Îți dau notițele mele și rezultatele, deja anonimizate: [lipește textul]. Scrie abstractul strict din ce ți-am dat, în structura cerută, în limita de cuvinte, ton științific, fără afirmații mai tari decât arată rezultatele. Nu inventa cifre, referințe sau rezultate; unde lipsește ceva, pune [de completat]. La final, spune-mi numărul de cuvinte și ce frază ai scurta prima dacă trebuie tăiat.
+```
+
+- **Când îl folosești:** Când ai datele și ideile, dar ai de încăput totul în limita de cuvinte a conferinței.
+- **Ce verifici:** Fiecare cifră, față de datele tale; că concluzia nu exagerează; regulile conferinței privind folosirea AI și anonimizarea (prezentarea de caz se face fără elemente care identifică pacientul).
+- **Ce nu pui în chat:** Date de pacient neanonimizate: nume, inițiale, vârste exacte, localități, date ale internării; nici date nepublicate ale altor colegi fără acordul lor.
 
 ---
 
