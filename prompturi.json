@@ -1,7 +1,7 @@
 {
   "sursa": "https://aplicabilai.ro/prompturi/",
   "licenta": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.ro), atribuire: aplicabilai.ro",
-  "actualizat": "2026-12-02",
+  "actualizat": "2026-12-04",
   "meserii": [
     {
       "meserie": "agricultori",
@@ -214,6 +214,51 @@
           "verifici": "Că lista se potrivește contractului și dreptului aplicabil; orice regulă legală o verifici în legislația în vigoare, nu o iei din răspuns.",
           "nu_pui": "Textul contractului real, numele părților, valoarea contractului sau clauzele negociate.",
           "adaugat": "2026-11-15"
+        },
+        {
+          "categorie": "Redactare",
+          "titlu": "Plan pentru concluziile scrise după dezbateri",
+          "prompt": "Ajută-mă să fac planul concluziilor scrise într-o cauză de tipul [tipul cauzei, de ex. „acțiune în pretenții” / „contestație la executare”], pentru [reclamant / pârât]. Situația, anonimizată: [ce s-a cerut, pe scurt]. Probele administrate, descrise general: [de ex. „înscrisuri, un martor, o expertiză contabilă”]. Argumentele mele principale: [lista, în cuvintele mele]. Argumentele părții adverse: [lista]. Vreau: 1) ordinea în care să prezint argumentele, de la cel mai puternic; 2) pentru fiecare argument, ce probă îl susține și ce răspuns dau la argumentul advers corespunzător; 3) o concluzie de 3–4 rânduri cu ce solicit instanței. Format: titluri și puncte, maximum o pagină. Nu scrie temeiuri legale și nu cita jurisprudență; las locuri marcate [temei de verificat] unde e nevoie.",
+          "cand": "Când pregătești concluziile scrise după închiderea dezbaterilor și vrei o ordine clară a argumentelor înainte să redactezi.",
+          "verifici": "Că planul nu omite niciun capăt de cerere și nicio probă; fiecare temei și fiecare decizie le adaugi tu, după verificarea în sursa oficială.",
+          "nu_pui": "Numele părților, numărul dosarului, instanța, sumele, citate din înscrisuri sau din declarațiile martorilor.",
+          "adaugat": "2026-12-04"
+        },
+        {
+          "categorie": "Comunicare cu clientul",
+          "titlu": "Răspuns către clientul care vine cu argumente de la ChatGPT",
+          "prompt": "Scrie un email către un client care mi-a trimis un răspuns primit de la un chatbot și pune la îndoială [strategia aleasă / un pas procedural / onorariul]. Ce susține răspunsul primit de el, pe scurt: [rezumat general, fără detalii din dosar]. Ce știu eu și el nu vede: [de ex. „răspunsul nu ține cont de probele din dosar” / „citează o regulă care nu se aplică situației”, formulat general]. Ton calm, respectuos, fără ironie față de client. Structură: mulțumesc că mi-a spus; explic în 2–3 fraze de ce un chatbot poate da răspunsuri care sună sigur, dar nu cunosc dosarul și pot greși; răspund pe fond la ideea lui, pe înțelesul lui; propun o discuție. Maximum 15 rânduri, fără promisiuni despre rezultat.",
+          "cand": "Când un client contestă strategia sau onorariul pe baza unui răspuns de la un chatbot și vrei să-i răspunzi fără să-l pierzi.",
+          "verifici": "Că explicația de pe fond e corectă juridic pentru cauza lui și că textul nu sună defensiv; ce ține de strategie completezi tu.",
+          "nu_pui": "Numele clientului, detaliile cauzei, strategia de apărare sau textul integral al mesajului primit de la el.",
+          "adaugat": "2026-12-04"
+        },
+        {
+          "categorie": "Organizare",
+          "titlu": "Cronologia faptelor dintr-o speță, din notițe anonimizate",
+          "prompt": "Din notițele mele de mai jos, anonimizate (părțile sunt „reclamantul”, „pârâta”, „martorul A”), fă cronologia faptelor unei cauze de tipul [tipul cauzei]: [lipește notițele, fără nume și fără date de identificare]. Format: un tabel cu coloanele „Moment” (așa cum apare în notițe: dată relativă sau ordine), „Ce s-a întâmplat” (o frază), „Ce document sau probă îl susține” (dacă reiese din notițe; altfel scrie „de verificat”). La final, o listă separată cu: contradicții între notițe, goluri în cronologie și întrebări pe care să i le pun clientului. Nu completa nimic ce nu apare în notițe.",
+          "cand": "Când pui în ordine faptele unei cauze înainte de redactarea unei cereri sau a unei întâmpinări.",
+          "verifici": "Fiecare rând față de actele din dosar; AI-ul poate muta un fapt în ordinea greșită sau poate deduce ceva ce n-ai scris.",
+          "nu_pui": "Nume, date calendaristice exacte, adrese, sume sau orice combinație de detalii care ar identifica speța; nici fragmente din înscrisuri.",
+          "adaugat": "2026-12-04"
+        },
+        {
+          "categorie": "Redactare",
+          "titlu": "Revizia de claritate a unui paragraf dintr-o cerere, fără schimbarea sensului",
+          "prompt": "Revizuiește pentru claritate paragraful de mai jos, scris de mine și anonimizat, dintr-o [cerere de chemare în judecată / întâmpinare / notificare]: [lipește paragraful]. Reguli: nu schimba sensul juridic, nu adăuga argumente, temeiuri sau citări, păstrează termenii tehnici exact cum sunt. Scurtează frazele de peste 40 de cuvinte, elimină repetițiile și pune ideea principală la început. Dă-mi: 1) varianta revizuită; 2) o listă cu fiecare modificare și motivul ei, ca să pot accepta sau respinge fiecare schimbare.",
+          "cand": "Când ai un paragraf greu de urmărit și vrei o variantă mai clară înainte de depunere, păstrând tu controlul asupra conținutului.",
+          "verifici": "Fiecare modificare din listă: că nu s-a pierdut o nuanță juridică, o condiție sau o rezervă; varianta finală o decizi tu.",
+          "nu_pui": "Paragrafe cu numele părților, sume, numere de dosar sau citate din actele cauzei; anonimizezi înainte.",
+          "adaugat": "2026-12-04"
+        },
+        {
+          "categorie": "Redactare",
+          "titlu": "Email în engleză către un avocat corespondent din străinătate",
+          "prompt": "Scrie în engleză un email profesional către un avocat dintr-o altă țară, pe care [nu îl cunosc / l-am mai contactat], pentru o cauză de tipul [tipul cauzei, de ex. „recuperarea unei creanțe de la o firmă din străinătate”]. Ce îi cer: [de ex. „informații generale despre procedură” / „disponibilitatea de a prelua cauza” / „o ofertă de onorariu”]. Situația, descrisă general și anonimizat: [2–3 fraze]. Precizez că detaliile cauzei le transmit după ce confirmă că nu are conflict de interese. Ton formal, colegial, maximum 15 rânduri. Sub email, pune traducerea în română, ca să verific ce am scris.",
+          "cand": "Când contactezi un confrate din altă țară pentru o cauză transfrontalieră și vrei un prim email clar, fără să dezvălui detalii.",
+          "verifici": "Traducerea în română față de textul în engleză și că emailul nu cuprinde nimic din dosar înainte de verificarea conflictului de interese.",
+          "nu_pui": "Numele clientului sau al părții adverse, sumele, numărul dosarului sau orice detaliu care ar identifica cauza.",
+          "adaugat": "2026-12-04"
         }
       ]
     },

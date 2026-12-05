@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini în română, pe meserii
 
-**119 de prompturi gratuite, scrise direct în limba română**, pentru 11 meserii: agricultori, avocați, construcții și meseriași, contabili, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
+**124 de prompturi gratuite, scrise direct în limba română**, pentru 11 meserii: agricultori, avocați, construcții și meseriași, contabili, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
 
 Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: **când** îl folosești, **ce verifici** în răspuns și **ce date nu pui** în chat.
 
@@ -11,7 +11,7 @@ Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: *
 | Meserie | Prompturi | Categorii |
 |---|---:|---|
 | 🌾 [Agricultori](meserii/agricultori.md) | 13 | Planificare, Vânzare, Documente, Organizare |
-| ⚖️ [Avocați](meserii/avocati.md) | 9 | Redactare, Comunicare cu clientul, Cercetare, Organizare |
+| ⚖️ [Avocați](meserii/avocati.md) | 14 | Redactare, Comunicare cu clientul, Cercetare, Organizare |
 | 🛠️ [Construcții și meseriași](meserii/constructii-meseriasi.md) | 13 | Clienți, Oferte, Organizare, Siguranță, Promovare |
 | 📊 [Contabili](meserii/contabili.md) | 13 | Comunicare cu clienții, Organizare, Excel, Oferte și onorarii |
 | 🤝 [HR și salarizare](meserii/hr-salarizare.md) | 9 | Recrutare, Comunicare internă, Organizare, Regulamente și proceduri, Salarizare și pontaj |
@@ -54,4 +54,4 @@ Ai un prompt care chiar te ajută la muncă? Deschide un [issue](https://github.
 
 Vezi și: [awesome-ai-romana](https://github.com/aplicabilai/awesome-ai-romana), resurse gratuite despre AI în limba română.
 
-<sub>Ultimul prompt adăugat: 2026-12-02.</sub>
+<sub>Ultimul prompt adăugat: 2026-12-04.</sub>
