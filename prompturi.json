@@ -1,7 +1,7 @@
 {
   "sursa": "https://aplicabilai.ro/prompturi/",
   "licenta": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.ro), atribuire: aplicabilai.ro",
-  "actualizat": "2026-12-04",
+  "actualizat": "2026-12-06",
   "meserii": [
     {
       "meserie": "agricultori",
@@ -598,6 +598,51 @@
           "verifici": "Formulele pe 3–4 rânduri de test calculate de mână (inclusiv o tură peste miezul nopții și o zi fără ore suplimentare); regulile de ore suplimentare și de muncă de noapte le verifici în Codul muncii și în contractul colectiv sau regulamentul intern, nu în răspunsul AI-ului.",
           "nu_pui": "Pontajul real cu numele angajaților, marca sau CNP-ul; lucrezi pe date fictive și copiezi formula în fișierul tău.",
           "adaugat": "2026-11-16"
+        },
+        {
+          "categorie": "Recrutare",
+          "titlu": "Email de ofertă de angajare către candidatul ales",
+          "prompt": "Ești specialist HR la o firmă de [domeniu]. Scrie un email de ofertă de angajare pentru candidatul ales pe postul de [post]. Include: felicitarea pentru rezultatul interviurilor, postul și departamentul, tipul contractului ([perioadă nedeterminată / determinată], [normă întreagă / parțială]), programul, locul de muncă ([sediu / hibrid]), data propusă de începere, beneficiile pe care le enumăr aici: [beneficii], documentele de adus la angajare, termenul până la care așteptăm răspunsul și persoana de contact (doar funcția, fără nume). Lasă salariul ca [SALARIU BRUT], îl completez eu. Ton cald și profesionist, maximum 220 de cuvinte, cu un subiect de email scurt. La final, spune într-o frază că oferta devine fermă abia la semnarea contractului individual de muncă.",
+          "cand": "Când ai ales candidatul după interviuri și îi trimiți oferta în scris, înainte de contract.",
+          "verifici": "Că tipul contractului, programul, beneficiile și data corespund cu ce a aprobat managerul; că suma o pui tu din grila aprobată; că emailul nu promite nimic ce nu intră apoi în contract.",
+          "nu_pui": "Numele candidatului, datele din CV, salariul real, adresa sau telefonul lui; le adaugi tu în emailul final, în afara AI-ului.",
+          "adaugat": "2026-12-06"
+        },
+        {
+          "categorie": "Recrutare",
+          "titlu": "Răspuns candidatului care întreabă în ce stadiu e aplicația lui",
+          "prompt": "Scrie un răspuns scurt și politicos pentru un candidat care a scris să întrebe în ce stadiu e aplicația lui pentru postul de [post]. Situația: [ex.: interviurile se încheie peste o săptămână / decizia a întârziat pentru că managerul e plecat / s-a deschis o a doua etapă]. Spune-i sincer unde e procesul, când poate aștepta un răspuns ([interval aproximativ]) și că îl anunțăm oricum, indiferent de rezultat. Fără promisiuni despre rezultat și fără scuze lungi. Maximum 90 de cuvinte, cu formulă de încheiere și semnătura [funcția, firma].",
+          "cand": "Când decizia întârzie și candidatul scrie să afle dacă mai e în proces.",
+          "verifici": "Că intervalul promis e realist și că chiar revii la el; că mesajul nu sugerează că a fost ales sau respins.",
+          "nu_pui": "Numele candidatului, ce s-a discutat la interviu, notele sau comparațiile cu alți candidați.",
+          "adaugat": "2026-12-06"
+        },
+        {
+          "categorie": "Organizare",
+          "titlu": "Email către angajatul nou pentru documentele lipsă din dosarul de personal",
+          "prompt": "Scrie un email către un angajat nou care începe pe [data] pe postul de [post], prin care îi cer documentele care lipsesc din dosarul de angajare. Documentele lipsă sunt: [listă, ex.: copie diplomă de studii, adeverință medicală de la medicul de medicina muncii, extras de cont pentru plata salariului]. Pentru fiecare document scrie pe un rând ce este și sub ce formă îl aduce (original, copie, scanat). Spune până când are nevoie să le trimită ([data]) și unde le predă ([la HR / pe adresa internă]). Ton prietenos, de bun venit, nu birocratic. Maximum 150 de cuvinte, cu subiect de email.",
+          "cand": "Când omul începe curând și din dosarul de angajare lipsesc acte.",
+          "verifici": "Că lista e cea din procedura voastră internă și din ce cere legea pentru postul respectiv (verifici în sursa oficială); că termenul lasă timp real.",
+          "nu_pui": "Numele angajatului, CNP-ul, datele din actele pe care le-a trimis deja, IBAN-ul sau rezultatele medicale.",
+          "adaugat": "2026-12-06"
+        },
+        {
+          "categorie": "Comunicare internă",
+          "titlu": "Mesaj către angajați pentru programarea concediilor de odihnă pe anul următor",
+          "prompt": "Scrie un mesaj intern către toți angajații firmei ([număr aproximativ] de oameni, departamentele: [departamente]) prin care le cer să-și spună perioadele dorite pentru concediul de odihnă din [anul]. Include: de ce facem programarea (ca echipele să rămână acoperite), formatul în care trimit (tabelul atașat / formularul intern), data până la care trimit ([data]), regula pentru perioadele care se suprapun în aceeași echipă ([regula voastră, ex.: decide managerul, prioritate rotativă]) și cui pun întrebări (funcția). Adaugă la final 3 întrebări frecvente cu răspunsuri scurte, dar lasă loc [DE VERIFICAT] acolo unde răspunsul ține de Codul muncii sau de contractul colectiv. Ton clar și prietenos, maximum 220 de cuvinte.",
+          "cand": "La sfârșit de an, când strângi de la angajați perioadele dorite pentru programarea anuală a concediilor.",
+          "verifici": "Termenele și regulile de programare în Codul muncii, în regulamentul intern și în contractul colectiv, dacă există (sursa oficială, nu răspunsul AI); că fiecare [DE VERIFICAT] e completat înainte de trimitere.",
+          "nu_pui": "Numele angajaților, zilele rămase ale fiecăruia, motivele personale ale cererilor sau informații despre concedii medicale.",
+          "adaugat": "2026-12-06"
+        },
+        {
+          "categorie": "Salarizare și pontaj",
+          "titlu": "Tabel Excel pentru evidența zilelor de concediu de odihnă rămase",
+          "prompt": "Construiește-mi structura unui tabel Excel pentru evidența concediilor de odihnă pe un an. Coloane: cod angajat (ex.: A01, fără nume), departament, zile cuvenite pe an, zile reportate din anul trecut, zile efectuate pe fiecare lună (12 coloane), total efectuate, zile rămase. Dă-mi formulele exacte pentru total efectuate și zile rămase, o formatare condiționată care colorează rândul când zilele rămase scad sub [prag] și o formulă care avertizează dacă totalul efectuat depășește cuvenitul plus reportul. Arată un exemplu cu 3 angajați fictivi și explică pe scurt fiecare formulă. Nu presupune câte zile se cuvin: numărul îl completez eu în coloană.",
+          "cand": "Când ții evidența concediilor într-un fișier și vrei formulele pentru zile cuvenite, efectuate și rămase.",
+          "verifici": "Formulele pe 2–3 rânduri calculate de mână; numărul de zile cuvenite și regula de report le iei din contract, din regulamentul intern și din Codul muncii, nu din AI.",
+          "nu_pui": "Numele sau CNP-urile angajaților, tabelul real exportat din programul de salarizare, concediile medicale.",
+          "adaugat": "2026-12-06"
         }
       ]
     },
