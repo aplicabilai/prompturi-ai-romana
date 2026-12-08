@@ -1,7 +1,7 @@
 {
   "sursa": "https://aplicabilai.ro/prompturi/",
   "licenta": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.ro), atribuire: aplicabilai.ro",
-  "actualizat": "2026-12-06",
+  "actualizat": "2026-12-08",
   "meserii": [
     {
       "meserie": "agricultori",
@@ -509,6 +509,59 @@
           "verifici": "Lista de documente față de situația firmei (TVA, salariați) și termenele față de contractul și procedura cabinetului.",
           "nu_pui": "Numele clientului, CUI-ul, adrese de email sau linkuri reale, parole de acces; le adaugi tu în mesajul trimis.",
           "adaugat": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "meserie": "educatoare",
+      "meserie_titlu": "Educatoare (grădiniță)",
+      "icon": "🧸",
+      "url": "https://aplicabilai.ro/prompturi/educatoare/",
+      "prompturi": [
+        {
+          "categorie": "Comunicare cu părinții",
+          "titlu": "Convocare la ședința cu părinții, pe grupul grupei",
+          "prompt": "Ești educatoare la grupa [mică / mijlocie / mare] și vrei să chemi părinții la ședința grupei. Scrie un mesaj pentru grupul părinților, cald și clar, de maximum 8 rânduri, care să conțină: data [data], ora [ora], locul [sala grupei / online], durata aproximativă [durata] și ordinea de zi pe puncte: [subiectele, de ex. tema anului, programul zilei, serbarea de iarnă, alte întrebări]. Roagă părinții să confirme prezența cu un mesaj scurt și spune că cine nu poate veni primește informarea după ședință. Fără diminutive excesive și fără emoticoane multe. Dă-mi și o variantă mai scurtă, de 3 rânduri, pentru reamintirea din ziua ședinței.",
+          "cand": "Când anunți ședința cu părinții grupei și vrei un mesaj cu toate detaliile, plus o reamintire scurtă.",
+          "verifici": "Data, ora și locul, punct cu punct; că ordinea de zi e cea stabilită cu conducerea grădiniței; că tonul se potrivește grupului vostru.",
+          "nu_pui": "Numele copiilor sau ale părinților, situații ale unui copil anume, capturi de pe grupul părinților.",
+          "adaugat": "2026-12-08"
+        },
+        {
+          "categorie": "Comunicare cu părinții",
+          "titlu": "Proces-verbal al ședinței cu părinții, din notițe",
+          "prompt": "Transformă notițele mele de la ședința cu părinții într-un proces-verbal ordonat. Structura: antet (grădinița [numele unității], grupa [grupa], data [data], numărul de părinți prezenți [număr]), ordinea de zi, ce s-a discutat la fiecare punct, hotărârile luate și cine răspunde de fiecare, la final loc pentru semnături. Scrie la persoana a treia, în propoziții scurte, fără să adaugi nimic ce nu apare în notițe; unde notițele nu sunt clare, pune [de completat]. Notițele mele: [lipește notițele, fără nume de copii sau de părinți].",
+          "cand": "Când ai notițe scrise de mână sau în telefon și trebuie să predai procesul-verbal al ședinței.",
+          "verifici": "Că hotărârile și sumele (dacă s-au discutat) sunt exact cele votate; că AI-ul n-a adăugat puncte inventate; formatul cerut de grădinița ta.",
+          "nu_pui": "Numele părinților sau ale copiilor, discuțiile despre un copil anume, sumele strânse de la fiecare familie; le completezi tu în documentul final.",
+          "adaugat": "2026-12-08"
+        },
+        {
+          "categorie": "Activități la grupă",
+          "titlu": "Jocuri scurte de tranziție între activități",
+          "prompt": "Propune 8 jocuri de tranziție de 2–3 minute pentru o grupă [mică / mijlocie / mare] de grădiniță, legate de tema săptămânii [tema]. Le folosesc la trecerea de la o activitate la alta, la așezarea în cerc, la spălatul pe mâini și când așteptăm să ieșim afară. Pentru fiecare joc: numele, ce spune educatoarea (o numărătoare sau o rimă scurtă, scrisă de tine), ce fac copiii, de ce materiale e nevoie (dacă e cazul). Fără alergat prin sală, fără competiție cu eliminare, fără ecrane. Format: listă numerotată, câte 3–4 rânduri pe joc.",
+          "cand": "Când grupa se agită la trecerea dintre activități și vrei câteva jocuri noi, potrivite temei.",
+          "verifici": "Că jocurile sunt sigure în sala voastră și potrivite vârstei; rimele le citești cu voce tare înainte să le folosești, ca să sune firesc.",
+          "nu_pui": "Detalii despre un copil anume (cine se agită, cine nu participă), cerințele educaționale speciale ale unui copil.",
+          "adaugat": "2026-12-08"
+        },
+        {
+          "categorie": "Activități la grupă",
+          "titlu": "Poezie scurtă de memorizare pe tema săptămânii",
+          "prompt": "Scrie o poezie originală de memorizare pentru grupa [mică / mijlocie / mare] de grădiniță, pe tema [tema, de ex. iarna, fructele de toamnă, meseriile]. [2 / 3 / 4] strofe a câte 4 versuri scurte, cu rimă simplă și ritm ușor de bătut din palme, cuvinte pe care copiii de [vârsta] ani le cunosc. Adaugă sub poezie 3 gesturi sau mișcări care să însoțească versurile și 3 întrebări scurte pentru discuția de după.",
+          "cand": "Când pregătești o activitate de memorizare și vrei o poezie nouă, potrivită temei și vârstei grupei.",
+          "verifici": "Fiecare cuvânt și fiecare rimă, citind poezia cu voce tare; că versurile nu seamănă cu o poezie cunoscută a unui autor (dacă seamănă, renunți); că mesajul e potrivit vârstei.",
+          "nu_pui": "Numele copiilor din grupă (nici pentru o poezie „personalizată”) sau detalii despre familiile lor.",
+          "adaugat": "2026-12-08"
+        },
+        {
+          "categorie": "Serbări",
+          "titlu": "Scenetă pentru serbarea de iarnă a grupei",
+          "prompt": "Scrie o scenetă de [5–8] minute pentru serbarea de iarnă a unei grupe [mică / mijlocie / mare] de grădiniță, cu [număr] copii. Toți copiii au un rol: câteva roluri cu 1–2 replici scurte și restul în grupuri (fulgi, brăduți, spiridușii etc.) care spun versuri împreună. Tema: [de ex. Moș Crăciun își pierde lista, iarna vine în pădure]. Replicile au cel mult 8 cuvinte, cu rimă unde se poate. Marchează unde intră un cântec ales de mine [cântec], fără să scrii versurile cântecului. La final, lista rolurilor și ce costum simplu sau accesoriu are fiecare grup.",
+          "cand": "Când pregătești serbarea de Crăciun sau de iarnă și ai nevoie de un text în care să încapă toată grupa.",
+          "verifici": "Că fiecare replică poate fi spusă de un copil de vârsta respectivă; durata, citind sceneta cu voce tare; că rolurile nu pun niciun copil într-o situație neplăcută.",
+          "nu_pui": "Numele copiilor, cine primește ce rol, detalii despre timiditatea sau dificultățile unui copil anume; împarți rolurile tu, în afara AI-ului.",
+          "adaugat": "2026-12-08"
         }
       ]
     },
