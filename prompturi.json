@@ -1,7 +1,7 @@
 {
   "sursa": "https://aplicabilai.ro/prompturi/",
   "licenta": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.ro), atribuire: aplicabilai.ro",
-  "actualizat": "2026-12-08",
+  "actualizat": "2026-12-10",
   "meserii": [
     {
       "meserie": "agricultori",
@@ -125,6 +125,59 @@
           "verifici": "Cantitățile și data ridicării să le poți ține; pentru carne și lactate vândute direct, regulile sanitar-veterinare le verifici la DSVSA.",
           "nu_pui": "Adresa de acasă exactă, numărul de telefon în textul generat (îl adaugi tu), datele clienților.",
           "adaugat": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "meserie": "asistenti-medicali",
+      "meserie_titlu": "Asistenți medicali",
+      "icon": "💉",
+      "url": "https://aplicabilai.ro/prompturi/asistenti-medicali/",
+      "prompturi": [
+        {
+          "categorie": "Comunicare cu pacienții",
+          "titlu": "Recomandări pentru îngrijirea acasă după externare, pe înțelesul pacientului",
+          "prompt": "Ești asistent medical și pregătești o foaie pentru un pacient care pleacă acasă. Mai jos îți dau recomandările de externare scrise de medic și pașii din protocolul secției, fără date despre pacient. Rescrie-le pe înțelesul unui pacient și al familiei lui, fără să adaugi, să scoți sau să schimbi nimic din conținut: [lipește recomandările și pașii, fără nume, diagnostic sau date de identificare]. Format: un titlu scurt, apoi secțiunile „Ce faci în fiecare zi”, „La ce fii atent” și „Când suni sau revii la spital”, fiecare cu 3–6 puncte de câte o frază. Fără termeni medicali neexplicați, maximum o pagină. Unde textul meu nu e clar, nu ghici: scrie [DE COMPLETAT DE ASISTENT].",
+          "cand": "Când transformi recomandarea de externare într-o foaie cu pași simpli pentru pacient și aparținători.",
+          "verifici": "Fiecare punct față de recomandarea medicului și protocolul secției: tratamentul, dozele, orarul și semnele de alarmă rămân exact cum le-a scris medicul; dacă AI-ul a adăugat ceva, ștergi.",
+          "nu_pui": "Numele, CNP-ul, adresa, diagnosticul, numărul foii de observație, salonul sau orice altă dată după care pacientul poate fi recunoscut; doze și scheme de tratament nu cere de la AI.",
+          "adaugat": "2026-12-10"
+        },
+        {
+          "categorie": "Documentele turei",
+          "titlu": "Șablon de raport pentru predarea turei",
+          "prompt": "Propune un șablon de raport pentru predarea turei într-o secție de [tipul secției, de ex. medicală, chirurgicală, pediatrie], pe care îl completez apoi eu, în afara AI-ului. Doar rubricile, fără date de pacient: pentru fiecare pacient (identificat doar prin codul intern al secției) situația pe scurt, intervențiile făcute în tură, ce rămâne de făcut și ce trebuie urmărit; apoi evenimentele din tură, materialele și aparatura, mesajele pentru tura următoare. Format: tabel sau listă pe care o pot tipări pe o pagină A4. La final, o listă de verificare de 5 puncte pe care o parcurg înainte să semnez predarea.",
+          "cand": "Când vrei o structură fixă pentru predarea turei, ca nimic important să nu se piardă între ture.",
+          "verifici": "Că rubricile se potrivesc cu ce cer regulamentul secției și asistentul-șef; dacă unitatea are deja un formular, îl folosești pe acela.",
+          "nu_pui": "Nume de pacienți, diagnostice, tratamente, valori ale analizelor, numere de salon și pat: le completezi doar în formularul secției sau în sistemul unității.",
+          "adaugat": "2026-12-10"
+        },
+        {
+          "categorie": "Comunicare cu pacienții",
+          "titlu": "Răspuns calm pentru pacientul care refuză o procedură",
+          "prompt": "Sunt asistent medical. Un pacient refuză [procedura, de ex. o recoltare, o injecție, mobilizarea din pat] și spune că [motivul, în cuvintele lui, fără date despre el]. Scrie-mi 3 variante scurte (câte 3–4 fraze) de ce îi pot spune, pe ton calm și respectuos: îi recunosc temerea, îi explic simplu de ce s-a recomandat procedura, îi spun că are dreptul să refuze și că anunț medicul, care vorbește cu el. Fără presiune, fără amenințări, fără promisiuni despre rezultat și fără explicații medicale pe care nu le-a dat medicul. La final, 3 puncte despre ce notez după discuție, conform procedurii unității.",
+          "cand": "Când un pacient refuză o îngrijire și vrei să găsești cuvintele potrivite înainte să intri în salon.",
+          "verifici": "Că ce spui nu depășește ce a explicat medicul și că urmezi procedura unității pentru refuzul unei îngrijiri (cine anunță medicul, ce se consemnează și unde).",
+          "nu_pui": "Numele pacientului, diagnosticul, vârsta exactă, salonul sau detalii din discuție după care poate fi recunoscut.",
+          "adaugat": "2026-12-10"
+        },
+        {
+          "categorie": "Educație pentru sănătate",
+          "titlu": "Pliant de educație pentru sănătate pentru cabinetul școlar",
+          "prompt": "Sunt asistent medical în cabinetul unei școli. Fă-mi textul unui pliant despre [tema, de ex. spălatul corect pe mâini, păduchii, gustarea sănătoasă, somnul] pentru [elevii din clasele …/ părinți]. Pornește doar de la informațiile pe care ți le dau eu din materialul oficial: [lipește pasajele din ghidul sau campania pe care o folosești]. Format: titlu care atrage atenția, 5–7 puncte scurte, o casetă „Ce faci acasă” și o frază de încheiere. Limbaj potrivit vârstei, fraze scurte, maximum o pagină A5. Propune și 2 idei de desen sau pictogramă pentru fiecare secțiune.",
+          "cand": "Când pregătești un material pentru avizierul cabinetului, o oră de educație pentru sănătate sau un mesaj pentru părinți.",
+          "verifici": "Fiecare recomandare față de sursa oficială din care ai pornit (Ministerul Sănătății, INSP, campania în curs); fără sfaturi de tratament sau produse recomandate de AI.",
+          "nu_pui": "Nume de elevi, clase sau situații ale unor copii anume (cazuri de păduchi, boli, absențe).",
+          "adaugat": "2026-12-10"
+        },
+        {
+          "categorie": "Examene și formare",
+          "titlu": "Întrebări de verificare pentru examenul de grad principal sau concursul de post",
+          "prompt": "Mă pregătesc pentru [examenul de grad principal / concursul de post / testul de la cursul de EMC]. Mai jos îți dau un capitol din bibliografia oficială: [lipește textul capitolului]. Pornind DOAR din acest text, fă-mi 10 întrebări grilă cu câte 4 variante (un singur răspuns corect) și 3 întrebări cu răspuns scurt. Pune toate răspunsurile la final, separat, și lângă fiecare fraza din text pe care se bazează. Dacă o întrebare nu se poate formula doar din text, n-o pune.",
+          "cand": "Când înveți din bibliografia de examen și vrei să te verifici pe capitolul pe care tocmai l-ai citit.",
+          "verifici": "Fiecare răspuns corect față de fraza citată din bibliografie; dacă AI-ul a adăugat informații din afara textului, nu te baza pe ele.",
+          "nu_pui": "Cazuri reale din secție, cu date de pacient; nici subiecte de examen care nu sunt publice.",
+          "adaugat": "2026-12-10"
         }
       ]
     },
