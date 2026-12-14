@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini în română, pe meserii
 
-**144 de prompturi gratuite, scrise direct în limba română**, pentru 14 meserii: agricultori, asistenți medicali, avocați, construcții și meseriași, contabili, educatoare (grădiniță), funcționari publici, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
+**148 de prompturi gratuite, scrise direct în limba română**, pentru 14 meserii: agricultori, asistenți medicali, avocați, construcții și meseriași, contabili, educatoare (grădiniță), funcționari publici, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
 
 Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: **când** îl folosești, **ce verifici** în răspuns și **ce date nu pui** în chat.
 
@@ -15,7 +15,7 @@ Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: *
 | ⚖️ [Avocați](meserii/avocati.md) | 14 | Redactare, Comunicare cu clientul, Cercetare, Organizare |
 | 🛠️ [Construcții și meseriași](meserii/constructii-meseriasi.md) | 13 | Clienți, Oferte, Organizare, Siguranță, Promovare |
 | 📊 [Contabili](meserii/contabili.md) | 13 | Comunicare cu clienții, Organizare, Excel, Oferte și onorarii |
-| 🧸 [Educatoare (grădiniță)](meserii/educatoare.md) | 5 | Comunicare cu părinții, Activități la grupă, Serbări |
+| 🧸 [Educatoare (grădiniță)](meserii/educatoare.md) | 9 | Comunicare cu părinții, Activități la grupă, Serbări |
 | 🏛️ [Funcționari publici](meserii/functionari-publici.md) | 5 | Petiții și cereri de informații, Corespondență cu alte instituții, Documente interne |
 | 🤝 [HR și salarizare](meserii/hr-salarizare.md) | 14 | Recrutare, Comunicare internă, Organizare, Regulamente și proceduri, Salarizare și pontaj |
 | 🏠 [Imobiliare](meserii/imobiliare.md) | 9 | Anunțuri, Comunicare cu clienții, Organizare, Promovare |
@@ -57,4 +57,4 @@ Ai un prompt care chiar te ajută la muncă? Deschide un [issue](https://github.
 
 Vezi și: [awesome-ai-romana](https://github.com/aplicabilai/awesome-ai-romana), resurse gratuite despre AI în limba română.
 
-<sub>Ultimul prompt adăugat: 2026-12-12.</sub>
+<sub>Ultimul prompt adăugat: 2026-12-14.</sub>
