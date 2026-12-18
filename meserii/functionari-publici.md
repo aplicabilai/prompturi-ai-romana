@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini pentru funcționari publici, în română
 
-5 prompturi gata de copiat pentru funcționari publici, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
+9 prompturi gata de copiat pentru funcționari publici, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
 
 > Versiunea cu buton de copiere, actualizată zilnic: [aplicabilai.ro/prompturi/functionari-publici/](https://aplicabilai.ro/prompturi/functionari-publici/?utm_source=github&utm_medium=referral&utm_campaign=prompturi-functionari-publici)
 
@@ -9,6 +9,8 @@
 - [Petiții și cereri de informații](#petiții-și-cereri-de-informații)
 - [Corespondență cu alte instituții](#corespondență-cu-alte-instituții)
 - [Documente interne](#documente-interne)
+- [Rapoarte și prezentări](#rapoarte-și-prezentări)
+- [Comunicare cu cetățenii](#comunicare-cu-cetățenii)
 
 ## Petiții și cereri de informații
 
@@ -44,6 +46,16 @@ Am primit o petiție care nu e de competența [instituției mele] și o trimit i
 - **Ce verifici:** Că instituția destinatară chiar are competența (verifici atribuțiile ei, nu te bazezi pe AI); temeiul și termenul redirecționării, din forma consolidată a OG 27/2002 și din procedura internă; că înștiințarea nu promite nimic în numele celeilalte instituții.
 - **Ce nu pui în chat:** Numele, adresa și datele de contact ale petentului, conținutul petiției copiat ca atare, numerele de înregistrare; le treci tu în adresele finale.
 
+### Adresă către altă instituție pentru solicitarea unor documente sau puncte de vedere
+
+```text
+Lucrez în [compartimentul] din [instituția mea] și, ca să pot soluționa o lucrare, am nevoie de [documente / informații / un punct de vedere] de la [instituția destinatară]. Lucrarea, descrisă general, fără date ale cetățeanului: [despre ce e lucrarea, pe scurt]. Ce cer concret: [lista documentelor sau a întrebărilor, câte una pe rând]. Scrie adresa oficială, de cel mult 15 rânduri: o frază cu obiectul și contextul lucrării, de ce avem nevoie de aceste informații (legat de atribuția noastră: [atribuția, de completat de mine]), solicitarea pe puncte numerotate, formulate ca întrebări sau cereri la care se poate răspunde punctual, și formula de încheiere cu rugămintea de a răspunde într-un termen pe care îl marchezi [termen, de completat de mine]. Lasă locuri marcate pentru [număr și dată de înregistrare], [persoana de contact din compartiment] și [temeiul legal, dacă e cazul]; nu le completa tu. Ton oficial, dar direct, fără fraze de umplutură. La final, separat, spune-mi dacă vreun punct din solicitare poate fi înțeles în două feluri.
+```
+
+- **Când îl folosești:** Când nu poți închide o lucrare fără documente, informații sau punctul de vedere al altei instituții și trebuie să le ceri în scris.
+- **Ce verifici:** Că punctele cerute sunt exact cele de care ai nevoie și că instituția destinatară chiar le deține (verifici atribuțiile ei, nu te bazezi pe AI); termenul de răspuns și temeiul, din lege sau din protocolul dintre instituții; antetul, semnăturile și circuitul de avizare cerute de procedura internă.
+- **Ce nu pui în chat:** Numele, CNP-ul, adresa sau numărul de dosar al cetățeanului la care se referă lucrarea, copii ale actelor lui, numere de înregistrare; le treci tu în adresa finală, în afara AI-ului.
+
 ## Documente interne
 
 ### Rezumatul unui act normativ nou, pe înțelesul colegilor
@@ -65,6 +77,40 @@ Transformă notițele mele de la o ședință de lucru într-un proces-verbal or
 - **Când îl folosești:** Când ai notițe de la o ședință a compartimentului sau de la o întâlnire cu altă instituție și trebuie să predai procesul-verbal cu sarcini și responsabili.
 - **Ce verifici:** Că hotărârile, sarcinile și termenele sunt exact cele stabilite în ședință; că AI-ul n-a adăugat puncte sau concluzii inventate; formatul de proces-verbal cerut de procedura internă a instituției.
 - **Ce nu pui în chat:** Numele colegilor (le treci tu în documentul final), discuții despre cazuri ale unor cetățeni, evaluări sau sancțiuni ale angajaților, informații despre achiziții în curs sau litigii.
+
+## Rapoarte și prezentări
+
+### Raport anual de activitate al compartimentului, din cifre și notițe
+
+```text
+Trebuie să predau contribuția [compartimentului meu, de ex. registratură, taxe și impozite, urbanism] la raportul anual de activitate al [instituției] pe anul [anul]. Îți dau mai jos atribuțiile compartimentului, cifrele din evidențele noastre și notițele mele. Scrie capitolul compartimentului, de cel mult două pagini, cu structura: 1) atribuțiile, pe scurt; 2) activitatea în cifre, într-un tabel cu coloanele „Indicator”, „Anul [anul]” și, dacă îți dau, „Anul anterior”; 3) realizările principale, 3–5 puncte; 4) dificultățile întâmpinate și cauzele lor, pe puncte; 5) propuneri pentru anul următor. Folosește DOAR cifrele și faptele de mai jos: nu calcula procente sau evoluții pe care nu ți le dau, nu adăuga realizări și nu înfrumuseța; unde lipsește ceva scrie [de completat]. Stil de raport oficial, propoziții scurte, la persoana a treia. Atribuțiile: [lipește]. Cifrele: [lipește indicatorii și valorile, fără date despre persoane]. Notițele: [lipește].
+```
+
+- **Când îl folosești:** Când se strâng contribuțiile compartimentelor pentru raportul anual de activitate și ai cifrele, dar nu și textul.
+- **Ce verifici:** Fiecare cifră din tabel, cu evidența din care provine (registrul, aplicația, situațiile lunare); că AI-ul n-a adăugat procente, comparații sau realizări care nu erau în notițe; structura și formatul cerute de cine centralizează raportul; ce se publică și ce rămâne intern hotărăște conducerea.
+- **Ce nu pui în chat:** Nume de cetățeni sau de angajați, cazuri concrete care pot identifica o persoană, evaluări sau sancțiuni ale colegilor, informații despre litigii sau achiziții în curs, date neaprobate încă pentru publicare.
+
+### Prezentare pe slide-uri pentru ședință, din raportul compartimentului
+
+```text
+Am de prezentat în [ședința de consiliu / ședința conducerii / întâlnirea cu altă instituție] [ce prezint: activitatea compartimentului, stadiul unui proiect, o propunere], în cel mult [numărul] minute. Îți dau mai jos textul din care pornesc (raport, notă sau notițe). Fă structura prezentării în [numărul] slide-uri: pentru fiecare, titlul (o frază care spune concluzia, nu doar subiectul), 3–4 puncte scurte de pe ecran și 2–3 propoziții de spus cu voce tare. Primul slide spune de ce contează subiectul pentru cei din sală, ultimul spune ce le cerem (o decizie, un aviz, o informare). Unde merge un grafic sau un tabel, spune ce cifre din text să pun în el, fără să inventezi altele. Folosește doar informațiile din text; ce lipsește marchezi [de completat]. Textul: [lipește textul, fără date despre persoane].
+```
+
+- **Când îl folosești:** Când trebuie să prezinți în câteva minute, în fața consilierilor sau a conducerii, ce a făcut compartimentul sau un proiect.
+- **Ce verifici:** Că fiecare cifră și afirmație de pe slide-uri se regăsește în raportul sau nota aprobată; că titlurile nu promit mai mult decât s-a hotărât; ce se poate arăta într-o ședință publică (nu toate informațiile interne pot apărea pe ecran).
+- **Ce nu pui în chat:** Nume și date ale cetățenilor sau ale angajaților, documente neaprobate pentru publicare, oferte sau documentații din achiziții în curs, informații despre litigii în curs.
+
+## Comunicare cu cetățenii
+
+### Întrebări frecvente de la ghișeu, cu răspunsuri pentru site
+
+```text
+La [ghișeul / compartimentul] din [instituția mea] primim mereu aceleași întrebări de la cetățeni, la ghișeu și la telefon. Vreau o pagină de „Întrebări frecvente” pentru site și pentru avizier. Îți dau mai jos întrebările, așa cum le pun oamenii, și răspunsurile corecte, scrise de mine pe scurt. Pentru fiecare: reformulează întrebarea cum ar pune-o un cetățean (simplu, la persoana I), apoi răspunsul în 2–4 propoziții, pe înțelesul oricui, fără termeni juridici neexplicați; unde sunt pași, pune-i pe puncte. Grupează întrebările pe 2–4 teme, cu un titlu scurt pentru fiecare temă. Nu adăuga informații care nu sunt în răspunsurile mele: acte, taxe, termene sau program le lași exact cum le-am dat, iar unde lipsesc pui [de completat]. La final, spune-mi ce întrebări ar mai putea avea un cetățean după ce citește pagina. Întrebările și răspunsurile mele: [lipește lista, fără cazuri ale unor persoane anume].
+```
+
+- **Când îl folosești:** Când aceleași întrebări se repetă zilnic la ghișeu sau la telefon și vrei o pagină clară pe site, ca oamenii să vină cu actele complete.
+- **Ce verifici:** Actele, taxele, termenele și programul, cu procedura în vigoare și cu ce e publicat deja pe site, ca să nu se contrazică; că AI-ul n-a adăugat pași sau documente; aprobarea șefului de compartiment înainte de publicare.
+- **Ce nu pui în chat:** Cazuri concrete ale unor cetățeni ca exemplu, nume, adrese sau numere de dosar, situații sociale sau datorii la impozite ale cuiva, proceduri interne neaprobate pentru publicare.
 
 ---
 
