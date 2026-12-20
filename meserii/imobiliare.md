@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini pentru imobiliare, în română
 
-9 prompturi gata de copiat pentru imobiliare, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
+13 prompturi gata de copiat pentru imobiliare, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
 
 > Versiunea cu buton de copiere, actualizată zilnic: [aplicabilai.ro/prompturi/imobiliare/](https://aplicabilai.ro/prompturi/imobiliare/?utm_source=github&utm_medium=referral&utm_campaign=prompturi-imobiliare)
 
@@ -45,6 +45,16 @@ Anunțul: [lipește textul anunțului, fără adresa exactă și fără date ale
 - **Ce verifici:** Că fiecare informație pe care o adaugi după listă e verificată la proprietate sau în acte, nu preluată din sugestiile AI-ului; formulările reformulate, ca să rămână adevărate.
 - **Ce nu pui în chat:** Adresa exactă, numele proprietarului, numărul de carte funciară sau date din extrasul CF și din acte.
 
+### Prezentarea zonei pentru anunț, din informațiile verificate de tine
+
+```text
+Scrie un paragraf despre zonă pentru anunțul unui [tipul proprietății] din [cartierul / localitatea]. Folosește DOAR informațiile de mai jos, pe care le-am verificat eu (pe hartă sau la fața locului): școli și grădinițe: [ce există și cât de aproape, cum am măsurat]; transport: [stații, linii, cum se ajunge în centru]; magazine și servicii: [ce e în apropiere]; parcuri sau locuri de joacă: [dacă există]; ce e de știut sincer: [de exemplu trafic la ore de vârf, zgomot, șantier în apropiere]. Maximum 90 de cuvinte, ton informativ, fără superlative („zonă de vis”, „ultracentral”). Scrie distanțele exact cum ți le-am dat, fără să le rotunjești în jos și fără să adaugi „X minute până la …” dacă nu ți-am dat eu durata. Dacă o informație nu e în lista mea, nu o pune.
+```
+
+- **Când îl folosești:** Când completezi un anunț și vrei un paragraf despre zonă care răspunde la întrebările cumpărătorilor, fără promisiuni pe care nu le poți susține la vizionare.
+- **Ce verifici:** Fiecare distanță și fiecare durată, față de hartă sau de ce ai văzut tu; că nu a apărut nicio școală, stație sau parc pe care nu l-ai dat; că minusul sincer al zonei nu a dispărut din text.
+- **Ce nu pui în chat:** Adresa exactă (strada, numărul, blocul, apartamentul), numele proprietarului sau al vecinilor, detalii despre cine locuiește în bloc.
+
 ## Comunicare cu clienții
 
 ### Răspuns la o cerere
@@ -87,6 +97,16 @@ Scrie un răspuns către un cumpărător care a oferit [oferta] pentru un [tipul
 - **Ce verifici:** Sumele și răspunsul proprietarului, exact cum le-a spus; că nu apare nicio promisiune sau concesie pe care proprietarul nu a făcut-o; că mesajul nu dezvăluie cât ar accepta minim proprietarul.
 - **Ce nu pui în chat:** Numele cumpărătorului sau al proprietarului, prețul minim acceptat de proprietar, motivul vânzării, situația financiară sau creditul cumpărătorului.
 
+### Mesaj către un client care nu a mai răspuns după primul contact
+
+```text
+Scrie un mesaj de revenire către un [cumpărător / chiriaș] care a cerut informații despre un [tipul proprietății] din zona [zona] acum [câte zile] și apoi nu a mai răspuns. Ce știu despre ce caută: [bugetul aproximativ, numărul de camere, zona, fără nume]. Ce am nou să-i spun: [o informație nouă despre proprietate / o proprietate asemănătoare / nimic nou]. Mesajul: o amintire scurtă a discuției, informația nouă dacă există, o singură întrebare simplă la care poate răspunde cu da sau nu (de exemplu dacă mai caută). Ton prietenos, fără presiune și fără „ofertă limitată”, maximum 70 de cuvinte. Dă-mi două variante: una pentru WhatsApp și una pentru email, cu subiect.
+```
+
+- **Când îl folosești:** Când un lead a cerut detalii sau o vizionare și apoi a tăcut câteva zile, iar tu vrei să afli dacă mai e interesat fără să pară că insiști.
+- **Ce verifici:** Că informația nouă despre proprietate e reală și actuală; că mesajul nu inventează urgențe („mai sunt doi interesați”) care nu există; că nu trimiți mai mult de unul-două mesaje de revenire aceluiași client.
+- **Ce nu pui în chat:** Numele, telefonul sau emailul clientului, situația lui financiară sau de credit, conversațiile anterioare copiate întregi.
+
 ## Organizare
 
 ### Listă pentru vizionare
@@ -99,6 +119,16 @@ Fă o listă de verificare pentru o vizionare de apartament: ce pregătești în
 - **Ce verifici:** Că lista se potrivește proprietății.
 - **Ce nu pui în chat:** Date ale clienților.
 
+### Mesaj pentru reprogramarea unei vizionări
+
+```text
+Scrie un mesaj scurt pentru WhatsApp către [un cumpărător / un chiriaș / proprietarul] ca să reprogramez vizionarea la [tipul proprietății] din zona [zona], stabilită pentru [ziua și ora]. Motivul, spus pe scurt și sincer: [motivul, de exemplu proprietarul nu poate fi acasă / am o urgență la altă tranzacție]. Propune două variante noi: [varianta 1] și [varianta 2], și roagă-l să aleagă una sau să propună el alta. Ton politicos, fără scuze lungi, maximum 60 de cuvinte. Fă și o a doua variantă, pentru cazul în care clientul a cerut el reprogramarea și eu confirm noua oră.
+```
+
+- **Când îl folosești:** Când tu, proprietarul sau clientul nu mai puteți ajunge la vizionarea stabilită și vrei să păstrezi interesul clientului cu un mesaj trimis repede.
+- **Ce verifici:** Zilele și orele propuse, față de agenda ta și a proprietarului; că motivul e cel real și nu dezvăluie detalii private ale proprietarului.
+- **Ce nu pui în chat:** Numele și telefonul clientului sau al proprietarului, adresa exactă, motive personale ale proprietarului (boală, călătorii, situație de familie).
+
 ## Promovare
 
 ### Postare pentru rețele
@@ -110,6 +140,16 @@ Scrie o postare scurtă pentru Facebook despre [proprietatea sau un sfat pentru 
 - **Când îl folosești:** Când vrei conținut pentru pagina agenției.
 - **Ce verifici:** Că informațiile sunt corecte și actuale.
 - **Ce nu pui în chat:** Adrese exacte sau date ale proprietarilor.
+
+### Script pentru un clip scurt de prezentare a proprietății
+
+```text
+Scrie scriptul unui clip vertical de [30 / 45 / 60] de secunde, filmat cu telefonul, pentru prezentarea unui [tipul proprietății], [număr] camere, [suprafață utilă] mp, în zona [zona]. Ce am văzut la vizionare și vreau să arăt: [4–5 lucruri reale, în ordinea în care intri în locuință]. Structura, pe cadre: ce filmez (camera, unghiul), ce spun eu în cadru (fraze scurte, cum vorbesc normal), textul scurt de pe ecran (maximum 6 cuvinte). Începe cu o frază care spune din primele 3 secunde ce e special la proprietate și termină cu un îndemn simplu la mesaj sau la vizionare. Fără superlative, fără muzică descrisă și fără detalii pe care nu ți le-am dat. La final, o descriere pentru postare de maximum 40 de cuvinte.
+```
+
+- **Când îl folosești:** Când filmezi un clip pentru Facebook, Instagram sau TikTok și vrei să știi dinainte ce cadre faci și ce spui, ca să nu filmezi de trei ori.
+- **Ce verifici:** Că fiecare cadru arată ceva ce există cu adevărat și se vede la fel la vizionare; suprafața și camerele, față de acte; că nu filmezi obiecte personale ale proprietarului, fotografii de familie sau documente lăsate la vedere.
+- **Ce nu pui în chat:** Adresa exactă, numărul blocului sau al apartamentului, numele proprietarului, prețul minim acceptat de el.
 
 ---
 

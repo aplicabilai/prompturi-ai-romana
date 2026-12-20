@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini în română, pe meserii
 
-**157 de prompturi gratuite, scrise direct în limba română**, pentru 14 meserii: agricultori, asistenți medicali, avocați, construcții și meseriași, contabili, educatoare (grădiniță), funcționari publici, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
+**161 de prompturi gratuite, scrise direct în limba română**, pentru 14 meserii: agricultori, asistenți medicali, avocați, construcții și meseriași, contabili, educatoare (grădiniță), funcționari publici, HR și salarizare, imobiliare, medici, profesori, recepție și secretariat, șoferi și transport, vânzări și retail. Le copiezi, înlocuiești ce e între [paranteze drepte] și le lipești în ChatGPT, Claude, Gemini, Grok sau Copilot.
 
 Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: **când** îl folosești, **ce verifici** în răspuns și **ce date nu pui** în chat.
 
@@ -18,7 +18,7 @@ Fiecare prompt vine cu trei lucruri pe care le uită majoritatea colecțiilor: *
 | 🧸 [Educatoare (grădiniță)](meserii/educatoare.md) | 9 | Comunicare cu părinții, Activități la grupă, Serbări |
 | 🏛️ [Funcționari publici](meserii/functionari-publici.md) | 9 | Petiții și cereri de informații, Corespondență cu alte instituții, Documente interne, Rapoarte și prezentări, Comunicare cu cetățenii |
 | 🤝 [HR și salarizare](meserii/hr-salarizare.md) | 14 | Recrutare, Comunicare internă, Organizare, Regulamente și proceduri, Salarizare și pontaj |
-| 🏠 [Imobiliare](meserii/imobiliare.md) | 9 | Anunțuri, Comunicare cu clienții, Organizare, Promovare |
+| 🏠 [Imobiliare](meserii/imobiliare.md) | 13 | Anunțuri, Comunicare cu clienții, Organizare, Promovare |
 | 🩺 [Medici](meserii/medici.md) | 14 | Comunicare cu pacienții, Administrativ, Organizare, Formare |
 | 🍎 [Profesori](meserii/profesori.md) | 11 | Planificare, Materiale, Feedback, Comunicare, Evaluare |
 | 📞 [Recepție și secretariat](meserii/receptie-secretariat.md) | 9 | Comunicare, Organizare, Telefon, Corespondență |
@@ -57,4 +57,4 @@ Ai un prompt care chiar te ajută la muncă? Deschide un [issue](https://github.
 
 Vezi și: [awesome-ai-romana](https://github.com/aplicabilai/awesome-ai-romana), resurse gratuite despre AI în limba română.
 
-<sub>Ultimul prompt adăugat: 2026-12-18.</sub>
+<sub>Ultimul prompt adăugat: 2026-12-20.</sub>
