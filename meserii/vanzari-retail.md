@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini pentru vânzări și retail, în română
 
-9 prompturi gata de copiat pentru vânzări și retail, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
+14 prompturi gata de copiat pentru vânzări și retail, scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
 
 > Versiunea cu buton de copiere, actualizată zilnic: [aplicabilai.ro/prompturi/vanzari-retail/](https://aplicabilai.ro/prompturi/vanzari-retail/?utm_source=github&utm_medium=referral&utm_campaign=prompturi-vanzari-retail)
 
@@ -23,6 +23,16 @@ Scrie o descriere de produs pentru [produsul], cu [3 caracteristici reale]. Un p
 - **Când îl folosești:** Pentru magazinul online sau pentru raft.
 - **Ce verifici:** Fiecare caracteristică, față de fișa tehnică.
 - **Ce nu pui în chat:** Date ale clienților.
+
+### Texte scurte pentru etichetele de raft ale produselor
+
+```text
+Am de pus la raft [câte] produse noi în raionul [raionul]. Pentru fiecare îți dau numele și datele din fișa tehnică: [lista: produs – caracteristici din fișa tehnică]. Scrie pentru fiecare un text de etichetă de raft de maximum 2 rânduri scurte (cam 12 cuvinte în total): la ce îi folosește clientului și pentru cine e potrivit, în cuvintele clientului, nu în specificații. Pune textele într-un tabel cu două coloane: produs, text pentru etichetă. Nu adăuga caracteristici care nu sunt în ce ți-am dat și nu scrie „eco”, „durabil”, „cel mai bun” sau prețuri.
+```
+
+- **Când îl folosești:** Când pui produse noi la raft și vrei câte două rânduri pe etichetă care să-l ajute pe client să aleagă fără să caute un vânzător.
+- **Ce verifici:** Fiecare afirmație, față de fișa tehnică; că pe etichetă prețul și prețul anterior (la promoții) apar exact ca în sistem și după regulile de afișare, verificate la sursa oficială (ANPC).
+- **Ce nu pui în chat:** Prețurile de achiziție, marja, condițiile de la furnizor; cifrele de vânzări ale raionului.
 
 ## Clienți
 
@@ -55,6 +65,16 @@ Scrie o ofertă de preț pentru un client [persoană fizică / firmă] care a ce
 - **Când îl folosești:** Când un client sau o firmă îți cere „o ofertă pe mail” pentru mai multe produse.
 - **Ce verifici:** Fiecare preț, cantitate și total, recalculate de tine; termenul de livrare și garanția, din sistem; să nu fi apărut vreo reducere sau condiție inventată.
 - **Ce nu pui în chat:** Datele clientului (nume, CUI, adresă, telefon); prețurile de achiziție și marja; condițiile de la furnizori.
+
+### Răspunsuri la întrebările frecvente ale clienților pentru pagina magazinului
+
+```text
+Pregătesc secțiunea de întrebări frecvente pentru [site-ul / pagina de Facebook] a magazinului [tipul magazinului]. Întrebările pe care le primim cel mai des: [lista: de exemplu program, livrare, plată, retur, garanție, rezervarea unui produs]. Regulile magazinului, exact cum sunt: [pentru fiecare întrebare, ce facem noi]. Scrie pentru fiecare întrebare un răspuns de 2–3 propoziții, simplu, pe tonul unui vânzător amabil. La retur și garanție nu scrie termene sau drepturi din capul tău: folosește doar ce ți-am dat și adaugă la final „Detalii în politica de retur și garanție a magazinului”. Pune totul ca listă: întrebarea îngroșată, răspunsul dedesubt.
+```
+
+- **Când îl folosești:** Când pregătești secțiunea de întrebări frecvente pe site sau pe Facebook, ca să nu mai răspunzi de zece ori pe zi la aceleași întrebări.
+- **Ce verifici:** Fiecare răspuns, față de regulile reale ale magazinului; termenele de retur și garanția, la sursa oficială (ANPC, Your Europe) și cu cine răspunde de partea juridică, înainte de publicare.
+- **Ce nu pui în chat:** Date sau conversații ale clienților; condițiile de la furnizori; informații interne despre stoc sau marje.
 
 ## Promovare
 
@@ -90,6 +110,16 @@ Fă o instruire de 10 minute pentru vânzători despre [tema: cum recomanzi un p
 - **Ce verifici:** Că exemplele se potrivesc magazinului tău.
 - **Ce nu pui în chat:** Nume de clienți sau de colegi.
 
+### Notă de predare a turei pentru colegul care vine după tine
+
+```text
+Termin tura la [tipul magazinului] și las colegului din tura următoare o notă. Notițele mele, în ordinea în care le-am scris: [ce a rămas de făcut: comenzi de pregătit, clienți care revin pentru un produs, produse care s-au terminat la raft, marfă venită și nedescărcată, probleme la casă sau la o vitrină, ce a cerut șeful]. Fă din ele o notă de predare scurtă, pe puncte, în trei părți: 1) urgent, azi; 2) de urmărit; 3) de știut. Fiecare punct într-un rând, cu ce trebuie făcut și unde găsește detaliile (de exemplu: „comanda din sistem, la numărul trecut în caiet”). Nu adăuga nimic ce nu e în notițele mele.
+```
+
+- **Când îl folosești:** La finalul turei, când lași colegului comenzile în lucru, clienții care revin și ce lipsește din stoc.
+- **Ce verifici:** Că n-a căzut niciun punct din notițele tale și că nimic nu a fost adăugat; că ce e marcat urgent chiar e urgent.
+- **Ce nu pui în chat:** Numele, telefonul sau datele de comandă ale clienților (scrii doar „clientul de la comanda din sistem”); codurile de acces, parolele casei sau ale sistemului; sumele din casă.
+
 ## Vânzare
 
 ### Ce produse să-i mai propui clientului la cumpărare (upsell)
@@ -111,6 +141,26 @@ Lucrez ca vânzător la [tipul magazinului]. Un client îmi spune la [produsul] 
 - **Când îl folosești:** Când vrei să exersezi, înainte de tură, ce spui clientului care compară prețul cu telefonul în mână.
 - **Ce verifici:** Că fiecare avantaj spus clientului e real la magazinul tău; că răspunsul respectă politica de preț; garanția și condițiile de retur, din sistem și din sursa oficială.
 - **Ce nu pui în chat:** Prețurile de achiziție, marja, condițiile de la furnizori; numele clientului.
+
+### Mesaj de follow-up către clientul care a spus „mă mai gândesc”
+
+```text
+Lucrez la [tipul magazinului]. Un client s-a interesat de [produsul] acum [câte zile], a primit [o ofertă / prețul și detaliile] și a spus „mă mai gândesc”. Ce știu despre ce îi trebuie: [la ce îl folosește, ce l-a făcut să ezite, dacă a spus]. Ce pot să-i spun nou și adevărat: [de exemplu: produsul e în stoc, a venit modelul pe care îl voia, oferta e valabilă până la data aprobată]. Scrie-mi un singur mesaj de revenire pentru [WhatsApp / email / SMS], de maximum 4 rânduri, pe ton de vânzător care ajută, nu care insistă: amintește ce a căutat, spune lucrul nou, pune o întrebare simplă la care poate răspunde cu da sau nu și îi lasă loc să spună „nu mai vreau”. Fără „ultima șansă”, fără presiune, fără reduceri pe care nu ți le-am dat. Dă-mi și o variantă mai scurtă, de 2 rânduri.
+```
+
+- **Când îl folosești:** Când un client a plecat fără să cumpere sau n-a mai răspuns la ofertă și vrei să revii o singură dată, politicos.
+- **Ce verifici:** Prețul, stocul și termenul de valabilitate al ofertei, din sistem, în ziua în care trimiți; că lucrul „nou” spus clientului e real; că omul a fost de acord să fie contactat pe canalul ăsta.
+- **Ce nu pui în chat:** Numele, telefonul sau emailul clientului; istoricul lui de cumpărături; captura conversației; target-ul sau comisionul tău.
+
+### Răspuns la clientul care cere discount pentru o cantitate mare
+
+```text
+Un client [persoană fizică / firmă] vrea să cumpere [cantitatea] bucăți din [produsul] și cere o reducere pentru cantitate. Ce am voie să ofer, aprobat de [șef / magazin]: [de exemplu: reducerea aprobată, transport gratuit, un produs în plus, sau nimic în plus]. Dacă nu am voie să ofer nimic, ce pot spune adevărat despre preț: [de exemplu: e deja preț de promoție, includem montajul]. Scrie-mi un răspuns de 4–6 rânduri, calm și clar, care: mulțumește pentru comandă, spune exact ce putem oferi (sau de ce prețul rămâne), propune pasul următor (confirmă comanda, trimitem oferta scrisă) și nu lasă impresia că mai negociem dacă nu putem. Dă-mi și varianta pe care o spun pe loc, în magazin, în 2–3 propoziții.
+```
+
+- **Când îl folosești:** Când un client sau o firmă îți cere „ce-mi faceți la preț dacă iau mai multe” și trebuie să răspunzi în limita aprobată.
+- **Ce verifici:** Că reducerea sau avantajul oferit e exact cel aprobat; prețul final și totalul, recalculate de tine; stocul pentru toată cantitatea și termenul de livrare, din sistem.
+- **Ce nu pui în chat:** Prețurile de achiziție, marja și pragul până la care poate coborî magazinul; datele clientului sau ale firmei (nume, CUI, telefon).
 
 ---
 
