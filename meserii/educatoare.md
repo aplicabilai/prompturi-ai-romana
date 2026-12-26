@@ -1,6 +1,6 @@
 # Prompturi ChatGPT, Claude și Gemini pentru educatoare (grădiniță), în română
 
-9 prompturi gata de copiat pentru educatoare (grădiniță), scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
+14 prompturi gata de copiat pentru educatoare (grădiniță), scrise direct în română. Merg în ChatGPT, Claude, Gemini, Grok sau Copilot. Înlocuiește ce e între [paranteze drepte] cu situația ta.
 
 > Versiunea cu buton de copiere, actualizată zilnic: [aplicabilai.ro/prompturi/educatoare/](https://aplicabilai.ro/prompturi/educatoare/?utm_source=github&utm_medium=referral&utm_campaign=prompturi-educatoare)
 
@@ -9,6 +9,7 @@
 - [Comunicare cu părinții](#comunicare-cu-părinții)
 - [Activități la grupă](#activități-la-grupă)
 - [Serbări](#serbări)
+- [Documente și proiecte](#documente-și-proiecte)
 
 ## Comunicare cu părinții
 
@@ -52,6 +53,26 @@ Scrie textul pentru avizierul părinților de la grupa [mică / mijlocie / mare]
 - **Ce verifici:** Că subiectele săptămânilor sunt cele din planificarea ta; că ideile pentru acasă sunt sigure și nu cer cumpărături; că textul încape pe avizier și se citește de la un pas distanță.
 - **Ce nu pui în chat:** Numele sau pozele copiilor, ce a spus sau a făcut un copil anume, nevoile unei familii.
 
+### Sfaturi pentru părinți despre adaptarea copilului la grădiniță
+
+```text
+Ești educatoare la grupa [mică / mijlocie / mare] și vrei să le dai părinților un text despre primele săptămâni la grădiniță, pentru [grupul grupei / avizier / ședința de început de an]. Scrie un text de maximum 200 de cuvinte, cald și liniștitor, în care spui: că plânsul de dimineață e obișnuit în primele săptămâni și de obicei trece; 5–6 sfaturi practice pentru acasă (despărțirea scurtă și fără plecat pe furiș, același ritual în fiecare dimineață, o jucărie mică de acasă dacă grădinița permite, venit la timp, vorbit frumos despre grădiniță, programul de somn și de masă apropiat de cel de la grădiniță); ce facem noi la grupă ca să-i fie copilului ușor [de ex. colțul liniștit, întâlnirea de dimineață, cântecul de bun venit]; cum ne pot anunța dacă îi îngrijorează ceva [secretariatul / educatoarea, la ora predării copilului]. Fără termeni de psihologie, fără promisiuni de felul „în două zile nu mai plânge” și fără emoticoane multe. Dă-mi și o variantă de 4 rânduri pentru grupul părinților.
+```
+
+- **Când îl folosești:** La începutul grupei mici sau când vin copii noi la grupă, ca părinții să știe la ce să se aștepte și cum pot ajuta dimineața.
+- **Ce verifici:** Că sfaturile se potrivesc regulilor grădiniței tale (jucării de acasă, ora sosirii, părintele care rămâne în sală); că textul nu dă sfaturi medicale sau psihologice; tonul, citindu-l ca un părinte emoționat.
+- **Ce nu pui în chat:** Numele copiilor care plâng sau se adaptează greu, ce ți-a povestit un părinte despre copilul lui, situații de familie sau probleme de sănătate.
+
+### Anunț pentru părinți despre o excursie sau o vizită tematică
+
+```text
+Ești educatoare la grupa [mică / mijlocie / mare] și grupa merge [la bibliotecă / la muzeu / la fermă / la teatru / la pompieri] pe [data], ca parte a proiectului „[titlul proiectului]”. Scrie un anunț pentru grupul părinților, de maximum 10 rânduri, clar și prietenos, care spune: unde mergem și ce vor vedea copiii (2 propoziții), data, ora plecării și ora întoarcerii [orele], cum ne deplasăm [pe jos / cu autocarul], cine însoțește grupa [educatoarele, părinți voluntari], ce trebuie să aibă copilul [îmbrăcăminte, apă, gustare], ce documente trebuie semnate și până când [acordul părinților, de predat până pe [data]] și ce se întâmplă cu copiii care nu merg [rămân la grădiniță cu [cine]]. Fără sume inventate: dacă e o taxă, pune [suma] și cum se plătește [cum]. Dă-mi și o reamintire de 3 rânduri pentru ziua dinainte.
+```
+
+- **Când îl folosești:** Când grupa iese din grădiniță la o vizită sau o excursie și părinții trebuie să afle tot ce trebuie, fără zeci de întrebări pe grup.
+- **Ce verifici:** Datele, orele și locul, comparate cu ce a aprobat conducerea grădiniței; că acordul părinților și regulile de deplasare sunt cele ale unității (le iei din procedura grădiniței, nu de la AI); că nu promiți ceva nehotărât.
+- **Ce nu pui în chat:** Numele copiilor sau ale părinților, cine are acordul semnat și cine nu, alergiile sau problemele de sănătate ale unui copil (pe acestea le discuți direct cu familia).
+
 ## Activități la grupă
 
 ### Jocuri scurte de tranziție între activități
@@ -94,6 +115,16 @@ Scrie o poveste originală pentru grupa [mică / mijlocie / mare] de grădiniț�
 - **Ce verifici:** Citind povestea cu voce tare: lungimea, cuvintele grele, dacă ceva poate speria copiii; că nu seamănă cu o poveste cunoscută a unui autor (dacă seamănă, renunți).
 - **Ce nu pui în chat:** Numele copiilor din grupă (nici pentru o poveste „cu ei”), întâmplări reale din grupă sau din familiile lor.
 
+### Ghicitori originale pe tema săptămânii
+
+```text
+Scrie 10 ghicitori originale pentru grupa [mică / mijlocie / mare] de grădiniță, pe tema săptămânii [tema, de ex. animalele domestice, legumele, mijloacele de transport, iarna]. Fiecare ghicitoare are 2–4 versuri scurte, cu rimă simplă, și descrie lucruri pe care copiii de [vârsta] ani le cunosc (cum arată, ce sunet face, la ce folosește). Răspunsul îl scrii separat, sub ghicitoare, ca să-l pot acoperi. Ordonează-le de la cea mai ușoară la cea mai grea. La final, propune 2 moduri de a le folosi: la întâlnirea de dimineață și ca moment-surpriză la o activitate (de ex. cu imaginea ascunsă într-un plic).
+```
+
+- **Când îl folosești:** Când vrei ghicitori noi pentru întâlnirea de dimineață sau ca moment de surpriză la o activitate, potrivite temei și vârstei grupei.
+- **Ce verifici:** Fiecare ghicitoare, citită cu voce tare: că are un singur răspuns posibil și că descrierea e corectă (AI-ul greșește uneori culori, sunete sau obiceiuri ale animalelor); că nu e copiată după o ghicitoare cunoscută; cuvintele grele pentru vârsta grupei.
+- **Ce nu pui în chat:** Numele copiilor din grupă, cine răspunde mai repede sau mai greu, detalii despre familiile lor.
+
 ## Serbări
 
 ### Scenetă pentru serbarea de iarnă a grupei
@@ -105,6 +136,28 @@ Scrie o scenetă de [5–8] minute pentru serbarea de iarnă a unei grupe [mică
 - **Când îl folosești:** Când pregătești serbarea de Crăciun sau de iarnă și ai nevoie de un text în care să încapă toată grupa.
 - **Ce verifici:** Că fiecare replică poate fi spusă de un copil de vârsta respectivă; durata, citind sceneta cu voce tare; că rolurile nu pun niciun copil într-o situație neplăcută.
 - **Ce nu pui în chat:** Numele copiilor, cine primește ce rol, detalii despre timiditatea sau dificultățile unui copil anume; împarți rolurile tu, în afara AI-ului.
+
+### Texte pentru diplomele copiilor la sfârșit de an
+
+```text
+Pregătesc diplomele de sfârșit de an pentru grupa [mică / mijlocie / mare], cu [număr] copii. Scrie [număr] formulări scurte și diferite pentru diplome, de câte 1–2 propoziții (maximum 20 de cuvinte), fiecare pornind de la o calitate sau o activitate frumoasă din anul acesta. Calitățile și activitățile din care alegi: [de ex. curiozitatea, ajutorul dat colegilor, poveștile spuse la întâlnirea de dimineață, construcțiile, desenul, cântecul, grija pentru plantele din sală, curajul la serbare]. Fără clasamente, fără „cel mai…”, fără comparații între copii și fără formulări care să sune a notă. Scrie și 3 variante pentru titlul diplomei și o urare scurtă pentru final, potrivită pentru [trecerea la grupa următoare / plecarea la clasa pregătitoare].
+```
+
+- **Când îl folosești:** Când pregătești diplomele pentru serbarea de sfârșit de an și vrei formulări diferite și calde, ca fiecare copil să primească altceva decât aceeași frază.
+- **Ce verifici:** Că fiecare formulare e adevărată pentru copilul căruia i-o dai (alegi tu, din ce știi despre el); că nicio diplomă nu sună mai „slab” decât alta; greșelile de scriere, înainte de tipărire.
+- **Ce nu pui în chat:** Numele copiilor, ce știi despre fiecare copil în parte (observațiile din caiet, dificultățile, situația familiei); potrivești tu formulările cu copiii, în afara AI-ului.
+
+## Documente și proiecte
+
+### Acord de parteneriat educațional între grădiniță și o instituție
+
+```text
+Scrie un acord de parteneriat educațional între grădinița [tipul unității, fără date de identificare] și [instituția parteneră, de ex. biblioteca locală, școala din cartier, un muzeu, pompierii], pentru proiectul „[titlul proiectului]”, cu grupa [mică / mijlocie / mare], pe perioada [perioada]. Structura: părțile (cu [de completat] pentru denumiri, adrese și reprezentanți), scopul proiectului (2–3 propoziții), 3–4 obiective formulate pentru copii, activitățile pe care le facem împreună [lista activităților, de ex. vizite, ateliere, lectură], obligațiile grădiniței și ale partenerului, durata acordului, modul de evaluare a proiectului (de ex. expoziție, album, raport scurt), loc pentru semnături. Limbaj administrativ simplu, cel mult două pagini; unde nu știi ce să scrii, pune [de completat] în loc să inventezi.
+```
+
+- **Când îl folosești:** Când grădinița pornește un proiect cu o bibliotecă, o școală, un muzeu sau o altă instituție și trebuie să scrii acordul de parteneriat pentru dosarul proiectului.
+- **Ce verifici:** Că structura e cea cerută de grădinița ta sau de inspectorat (dacă aveți un formular, îl folosești pe acela); denumirile și reprezentanții le completezi tu din documentele oficiale; că activitățile și obligațiile au fost discutate cu partenerul.
+- **Ce nu pui în chat:** Datele de identificare ale reprezentanților (CNP, telefoane, adrese personale), numele sau pozele copiilor, lista copiilor participanți.
 
 ---
 
